@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanuel Dupuis — Mathématiques, enseignement, textes</title>
+<meta name="description" content="Emmanuel Dupuis, professeur agrégé de mathématiques à l'Université d'Artois : parcours, textes et communications.">
+<style>
+  :root {
+    --encre: #1c1c1c;
+    --gris: #5f5f5f;
+    --filet: #d8d4cc;
+    --papier: #faf8f3;
+    --accent: #b3261e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.06rem;
+    line-height: 1.6;
+    color: var(--encre);
+    background: var(--papier);
+  }
+  header {
+    background: #111;
+    color: #f4f1ea;
+    padding: 3.5rem 1.25rem 3rem;
+  }
+  .page { max-width: 50rem; margin: 0 auto; }
+  .entete { display: flex; gap: 1.8rem; align-items: center; flex-wrap: wrap; }
+  .entete img {
+    width: 130px; height: 130px; border-radius: 50%;
+    object-fit: cover; border: 3px solid #f4f1ea;
+    filter: grayscale(100%);
+  }
+  h1 {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 2.6rem; letter-spacing: 0.02em;
+    margin: 0; text-transform: uppercase; line-height: 1.1;
+  }
+  .fonction { margin: 0.5rem 0 0; font-size: 1.15rem; }
+  .fonction strong { color: #fff; }
+  .mots { margin: 0.6rem 0 0; color: #bdb8ad; font-size: 0.95rem; }
+  .mots span::after { content: " / "; color: var(--accent); }
+  .mots span:last-child::after { content: ""; }
+  nav {
+    position: sticky; top: 0; z-index: 2;
+    background: var(--papier); border-bottom: 1px solid var(--filet);
+  }
+  nav .page { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; padding: 0.7rem 1.25rem; }
+  nav a {
+    font-family: "Helvetica Neue", Arial, sans-serif; font-size: 0.85rem;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--encre); text-decoration: none;
+  }
+  nav a:hover { color: var(--accent); }
+  main { padding: 0 1.25rem 3rem; }
+  section { padding-top: 2.6rem; }
+  h2 {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.12em;
+    margin: 0 0 1.2rem; padding-bottom: 0.4rem;
+    border-bottom: 3px solid var(--encre);
+  }
+  h2::before { content: "■ "; color: var(--accent); }
+  h3 {
+    font-size: 1rem; font-style: italic; font-weight: normal;
+    color: var(--gris); margin: 1.6rem 0 0.6rem;
+  }
+  ul.liste { list-style: none; padding: 0; margin: 0; }
+  ul.liste li {
+    display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.8rem;
+    padding: 0.65rem 0; border-bottom: 1px solid var(--filet);
+  }
+  .annee {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: bold; color: var(--accent); font-size: 0.95rem;
+  }
+  .titre { font-weight: bold; }
+  .lieu { display: block; color: var(--gris); font-size: 0.95rem; }
+  .resume { display: block; font-size: 0.95rem; margin-top: 0.3rem; }
+  .pdf {
+    font-family: "Helvetica Neue", Arial, sans-serif; font-size: 0.75rem;
+    letter-spacing: 0.08em; text-decoration: none;
+    color: #fff; background: var(--encre);
+    padding: 0.1rem 0.45rem; margin-left: 0.4rem; vertical-align: 0.1rem;
+  }
+  .pdf:hover { background: var(--accent); }
+  .texte p { margin: 0 0 0.9rem; }
+  footer {
+    border-top: 1px solid var(--filet); color: var(--gris);
+    font-size: 0.85rem; padding: 1.5rem 1.25rem 2.5rem;
+  }
+  @media (max-width: 560px) {
+    h1 { font-size: 2rem; }
+    ul.liste li { grid-template-columns: 1fr; gap: 0.1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="page entete">
+    <!-- Photo facultative : déposez un fichier photo.jpg dans le dépôt. Sans fichier, l'image ne s'affiche pas. -->
+    <img src="photo.jpg" alt="Emmanuel Dupuis" onerror="this.remove()">
+    <div>
+      <h1>Emmanuel Dupuis</h1>
+      <p class="fonction"><strong>Professeur agrégé de mathématiques</strong> — Université d'Artois</p>
+      <p class="mots">
+        <span>Licence Économie-Gestion</span><span>Formation continue</span><span>Enseignement en milieu pénitentiaire</span><span>Ingénieur Centrale Nantes</span>
+      </p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="page">
+    <a href="#presentation">Présentation</a>
+    <a href="#textes">Textes et communications</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#formation">Formation</a>
+    <a href="#engagements">Engagements</a>
+  </div>
+</nav>
+
+<main class="page">
+
+<section id="presentation" class="texte">
+  <h2>Présentation</h2>
+  <p>Enseignant à l'Université d'Artois depuis près de 30 ans, je m'engage pour l'accompagnement des étudiants et l'égalité des chances dans l'accès à l'enseignement supérieur.</p>
+  <p>Agrégé de mathématiques (classe exceptionnelle) et ingénieur diplômé de l'École Centrale de Nantes, je mets mes cours en vidéo pour favoriser l'autonomie des étudiants et consacrer le temps en classe au travail collectif.</p>
+  <p>Bassiste amateur, marqué par le post-punk, la cold wave et la no wave (1978-1984), ainsi que par la scène punk et alternative des squats de l'Est parisien au début des années 1980. J'en ai conservé l'esprit DIY, <em>Do It Yourself</em> — y compris pour cette page et les textes qui y sont publiés.</p>
+</section>
+
+<section id="textes">
+  <h2>Textes et communications</h2>
+
+  <h3>Mathématiques et ingénierie</h3>
+  <ul class="liste">
+    <!-- Pour ajouter un texte, copiez ce modèle :
+    <li><span class="annee">2026</span><span><span class="titre">Titre du texte</span><a class="pdf" href="pdf/nom-du-fichier.pdf">PDF</a><span class="lieu">Version du JJ mois 2026</span></span></li>
+    -->
+    <li><span class="annee">1995</span><span><span class="titre">Systèmes dynamiques à temps discret</span><a class="pdf" href="pdf/1995-cirm-systemes-dynamiques-temps-discret.pdf">PDF</a><span class="lieu">Exposé du 18 avril 1995 au CIRM (Luminy), séminaire Strasbourg–Lille sur les systèmes intégrables — version révisée en décembre 2026</span><span class="resume">Mécanique lagrangienne à temps discret d'après Moser, Veselov et Weinstein : groupoïdes et algébroïdes de Lie, lien entre temps discret et temps continu, questions sur des analogues globaux des connexions.</span></span></li>
+    <li><span class="annee">1992</span><span><span class="titre">Calcul différentiel sur les espaces et les groupes quantiques</span><a class="pdf" href="pdf/1992-dea-calcul-differentiel-quantique.pdf">PDF</a><span class="lieu">Mémoire de DEA, Université de Lille 1, soutenu le 27 juin 1992 — version révisée en décembre 2026</span><span class="resume">Introduction au calcul différentiel quantique dans le cadre de Maltsiniotis : q-algèbres de Berger et propriété de Poincaré-Birkhoff-Witt, monoïdes et groupes quantiques différentiels, déformation à plusieurs paramètres de GL(n) et groupe quantique GL<sub>p,q</sub>(2).</span></span></li>
+    <li><span class="annee">1989</span><span><span class="titre">Étude géométrique et algébrique des systèmes non linéaires : propriétés d'invariance et généralisation de la notion de zéro</span><a class="pdf" href="pdf/1989-centrale-memoire-systemes-non-lineaires.pdf">PDF</a><span class="lieu">Mémoire de recherche, École Centrale de Nantes</span></span></li>
+    <li><span class="annee">1988</span><span><span class="titre">Identification de fonctions de transfert continues par filtrage non linéaire à observations discrètes</span><a class="pdf" href="pdf/1988-identification-filtrage-non-lineaire.pdf">PDF</a><span class="lieu">Travail de fin d'études d'ingénieur, École centrale de Nantes, 1988 — version révisée en décembre 2026</span><span class="resume">Identification des coefficients d'une fonction de transfert à partir d'enregistrements échantillonnés, par filtre gaussien du second ordre sur l'état augmenté (Kopp et Orford, Piasco) : modèle discret avec terme correctif de Runge-Kutta, décomposition en transformations élémentaires, élimination des connaissances a priori, exemples numériques.</span></span></li>
+  </ul>
+
+  <h3>Enseignement à distance, DAEU et milieu pénitentiaire</h3>
+  <ul class="liste">
+    <li><span class="annee">2023</span><span><span class="titre">Point de vue de praticiens : le dispositif du DAEU à l'Université d'Artois</span><a class="pdf" href="pdf/2023-journee-etude-daeu-artois.pdf">PDF</a><span class="lieu">Journée d'étude, Université d'Artois, octobre 2023</span></span></li>
+    <li><span class="annee">2023</span><span><span class="titre">Enseigner sans parler, le DAEU à distance pour des étudiants détenus</span><a class="pdf" href="pdf/2023-fied-enseigner-sans-parler.pdf">PDF</a><span class="lieu">Poster, congrès de la FIED « Publics empêchés : le sur-mesure accessible à tous ? », Grenoble, 28 mars 2023 — travail collectif de l'équipe DAEU de l'Université d'Artois et de l'UPR de Lille</span><span class="resume">Comment enseigner à distance à des étudiants détenus, sans échange oral ni retour immédiat : cours rédigés de façon très détaillée, rôle central du responsable local d'enseignement, trajet hebdomadaire d'une copie. Le PDF contient le résumé publié dans le livre du congrès et le poster.</span></span></li>
+    <li><span class="annee">2022</span><span><span class="titre">Enjeux de l'agir ensemble dans deux contextes du Diplôme d'Accès aux Études Universitaires : des auditeurs à l'université en présentiel, des personnes incarcérées en enseignement à distance</span><a class="pdf" href="pdf/2022-aipu-agir-ensemble.pdf">PDF</a><span class="lieu">32e congrès de l'AIPU, juin 2022</span></span></li>
+  </ul>
+
+  <h3>Technologies pour l'enseignement (C2i)</h3>
+  <ul class="liste">
+    <li><span class="annee">2011</span><span><span class="titre">Contribution à la circulaire n° 2011-0012 du 9 juin 2011 relative au dispositif C2i</span></span></li>
+    <li><span class="annee">2010</span><span><span class="titre">Les différentes modalités d'évaluation : retour d'expérience sur l'évaluation de différents items</span><a class="pdf" href="pdf/2010-c2i2-mead-toulouse.pdf">PDF</a><span class="lieu">Séminaire national C2i2 MEAD, Toulouse, novembre 2010</span></span></li>
+    <li><span class="annee">2010</span><span><span class="titre">C2i MEAD : un exemple de mise en œuvre à l'Université d'Artois</span><a class="pdf" href="pdf/2010-unr-c2i-mead-artois.pdf">PDF</a><span class="lieu">Séminaire UNR, janvier 2010</span></span></li>
+    <li><span class="annee">2009</span><span><span class="titre">Mise en place d'une démarche de portefeuille de compétences pour le C2i2 MEAD</span><a class="pdf" href="pdf/2009-c2i2-mead-le-mans.pdf">PDF</a><span class="lieu">Séminaire national C2i2 MEAD, Le Mans, novembre 2009</span></span></li>
+  </ul>
+</section>
+
+<section id="parcours">
+  <h2>Parcours</h2>
+  <ul class="liste">
+    <li><span class="annee">2014 —</span><span><span class="titre">Responsable de l'enseignement des mathématiques, Formation continue</span><span class="lieu">Université d'Artois — coordination d'une équipe d'enseignants et modules à distance pour des adultes en reprise d'études, notamment des personnes incarcérées ; partenariat avec la Commission scolaire de la Seigneurie-des-Mille-Îles (Québec)</span></span></li>
+    <li><span class="annee">2014 —</span><span><span class="titre">Enseignement en milieu pénitentiaire</span><span class="lieu">Partenariat Université d'Artois – Unités pédagogiques régionales des établissements pénitentiaires : dispositif d'enseignement à distance en mathématiques pour le DAEU</span></span></li>
+    <li><span class="annee">2012 —</span><span><span class="titre">Responsable de la licence Économie-Gestion</span><span class="lieu">Université d'Artois — coordination pédagogique, jurys, Parcoursup, promotion d'environ 250 étudiants ; participation à la création de la Licence Compétences en Réseau (PIA3, alliance A2U)</span></span></li>
+    <li><span class="annee">2008–2011</span><span><span class="titre">Expert TICE</span><span class="lieu">Ministère de l'Enseignement supérieur — référentiel de compétences du C2i2 Métiers de l'environnement et de l'aménagement durables</span></span></li>
+    <li><span class="annee">2009–2015</span><span><span class="titre">Membre élu du conseil de la faculté d'économie</span><span class="lieu">Université d'Artois</span></span></li>
+    <li><span class="annee">2000–2004</span><span><span class="titre">Membre élu de la Commission de la formation et de la vie universitaire</span><span class="lieu">Université d'Artois</span></span></li>
+    <li><span class="annee">1999–2025</span><span><span class="titre">Enseignant correspondant, Service d'information et d'orientation</span><span class="lieu">Université d'Artois</span></span></li>
+    <li><span class="annee">1997 —</span><span><span class="titre">Professeur agrégé de mathématiques</span><span class="lieu">Université d'Artois</span></span></li>
+    <li><span class="annee">1996–1997</span><span><span class="titre">Professeur agrégé stagiaire</span><span class="lieu">Éducation nationale</span></span></li>
+    <li><span class="annee">1992–1995</span><span><span class="titre">Allocataire moniteur de recherche</span><span class="lieu">Université de Lille — groupoïdes et algébroïdes de Lie pour les systèmes dynamiques à temps discret, sous la direction scientifique d'Yvette Kosmann-Schwarzbach</span></span></li>
+    <li><span class="annee">1988</span><span><span class="titre">Ingénieur en recherche et développement</span><span class="lieu">Thales, Bagneux — logiciel d'identification de systèmes dynamiques (filtrage de Kalman étendu, calcul stochastique d'Itô)</span></span></li>
+  </ul>
+</section>
+
+<section id="formation">
+  <h2>Formation et distinctions</h2>
+  <ul class="liste">
+    <li><span class="annee">2022</span><span><span class="titre">Professional Certificate in Data Science</span><span class="lieu">Harvard University</span></span></li>
+    <li><span class="annee">2019</span><span><span class="titre">Chevalier dans l'ordre des Palmes académiques</span></span></li>
+    <li><span class="annee">1996</span><span><span class="titre">Agrégation externe de mathématiques</span></span></li>
+    <li><span class="annee">1989</span><span><span class="titre">Diplôme d'ingénieur, École Centrale de Nantes</span><span class="lieu">Spécialité mécanique et automatique, mention Bien</span></span></li>
+    <li><span class="annee">1984–1986</span><span><span class="titre">Classes préparatoires</span><span class="lieu">Mathématiques supérieures, lycée Robespierre, Arras ; mathématiques spéciales PC*, lycée Faidherbe, Lille</span></span></li>
+  </ul>
+</section>
+
+<section id="engagements">
+  <h2>Engagements</h2>
+  <ul class="liste">
+    <li><span class="annee">2023 —</span><span><span class="titre">Animateur, La Fresque du Climat</span><span class="lieu">Ateliers collaboratifs de sensibilisation aux enjeux climatiques</span></span></li>
+    <li><span class="annee">2023 —</span><span><span class="titre">Animateur, Nos vies bas carbone</span><span class="lieu">Ateliers participatifs sur la transition bas carbone</span></span></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <div class="page">© Emmanuel Dupuis — page mise à jour en décembre 2026. Fait main, sans éditeur ni comité.</div>
+</footer>
+
+<script>
+  // Masque automatiquement le bouton « PDF » quand le fichier n'a pas encore été déposé.
+  // Sur votre Mac (fichier ouvert directement), on ne masque rien.
+  if (location.protocol !== "file:") document.querySelectorAll("a.pdf").forEach(function (lien) {
+    fetch(lien.getAttribute("href"), { method: "HEAD" })
+      .then(function (r) { if (!r.ok) lien.remove(); })
+      .catch(function () { lien.remove(); });
+  });
+</script>
+
+</body>
+</html>
