@@ -141,7 +141,7 @@
     <!-- Pour ajouter un texte, copiez ce modèle :
     <li><span class="annee">2026</span><span><span class="titre">Titre du texte</span><a class="pdf" href="pdf/nom-du-fichier.pdf">PDF</a><span class="lieu">Version du JJ mois 2026</span></span></li>
     -->
-    <li><span class="annee">1995</span><span><span class="titre">Systèmes dynamiques à temps discret</span><a class="pdf" href="pdf/1995-cirm-systemes-dynamiques-temps-discret.pdf">PDF</a><span class="lieu">Exposé du 18 avril 1995 au CIRM (Luminy), séminaire Strasbourg–Lille sur les systèmes intégrables</span><span class="resume">Mécanique lagrangienne à temps discret d'après Moser, Veselov et Weinstein : groupoïdes et algébroïdes de Lie, lien entre temps discret et temps continu, questions sur des analogues globaux des connexions.</span></span></li>
+    <li><span class="annee">1995</span><span><span class="titre">Systèmes dynamiques à temps discret</span><a class="pdf" href="pdf/1995-cirm-systemes-dynamiques-temps-discret.pdf">PDF</a><span class="lieu">Exposé du 18 avril 1995 au CIRM (Luminy), séminaire Strasbourg–Lille sur les systèmes intégrables — version révisée en décembre 2026</span><span class="resume">Mécanique lagrangienne à temps discret d'après Moser, Veselov et Weinstein : groupoïdes et algébroïdes de Lie, lien entre temps discret et temps continu, questions sur des analogues globaux des connexions.</span></span></li>
     <li><span class="annee">1992</span><span><span class="titre">Calcul différentiel sur les espaces et les groupes quantiques</span><a class="pdf" href="pdf/1992-dea-calcul-differentiel-quantique.pdf">PDF</a><span class="lieu">Mémoire de DEA, Université de Lille 1, soutenu le 27 juin 1992 — version révisée en décembre 2026</span><span class="resume">Introduction au calcul différentiel quantique dans le cadre de Maltsiniotis : q-algèbres de Berger et propriété de Poincaré-Birkhoff-Witt, monoïdes et groupes quantiques différentiels, déformation à plusieurs paramètres de GL(n) et groupe quantique GL<sub>p,q</sub>(2).</span></span></li>
     <li><span class="annee">1989</span><span><span class="titre">Étude géométrique et algébrique des systèmes non linéaires : propriétés d'invariance et généralisation de la notion de zéro</span><a class="pdf" href="pdf/1989-centrale-memoire-systemes-non-lineaires.pdf">PDF</a><span class="lieu">Mémoire de recherche, École Centrale de Nantes</span></span></li>
     <li><span class="annee">1988</span><span><span class="titre">EKFFID — Extended Kalman Filter for Identification</span><a class="pdf" href="pdf/1988-thales-ekffid.pdf">PDF</a><span class="lieu">Séminaire interne Thales, Bagneux</span></span></li>
@@ -207,7 +207,8 @@
 
 <script>
   // Masque automatiquement le bouton « PDF » quand le fichier n'a pas encore été déposé.
-  document.querySelectorAll("a.pdf").forEach(function (lien) {
+  // Sur votre Mac (fichier ouvert directement), on ne masque rien.
+  if (location.protocol !== "file:") document.querySelectorAll("a.pdf").forEach(function (lien) {
     fetch(lien.getAttribute("href"), { method: "HEAD" })
       .then(function (r) { if (!r.ok) lien.remove(); })
       .catch(function () { lien.remove(); });
