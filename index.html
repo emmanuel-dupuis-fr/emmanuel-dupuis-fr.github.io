@@ -207,8 +207,7 @@
 
 <script>
   // Masque automatiquement le bouton « PDF » quand le fichier n'a pas encore été déposé.
-  // Sur votre Mac (fichier ouvert directement), on ne masque rien.
-  if (location.protocol !== "file:") document.querySelectorAll("a.pdf").forEach(function (lien) {
+  document.querySelectorAll("a.pdf").forEach(function (lien) {
     fetch(lien.getAttribute("href"), { method: "HEAD" })
       .then(function (r) { if (!r.ok) lien.remove(); })
       .catch(function () { lien.remove(); });
